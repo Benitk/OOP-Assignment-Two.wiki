@@ -1,2 +1,2 @@
-# Welcome to  our Ex2 wiki!
+# Welcome to The Maze of Waze!
 
