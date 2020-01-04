@@ -60,4 +60,4 @@
 		 * initialize new GUI getting Graph_Algo as paramter
 		 * this line will open the gui windo 
 		 */
-		Graph_GUI gugu = new Graph_GUI(ga);`
+		Graph_GUI gui = new Graph_GUI(ga);`
