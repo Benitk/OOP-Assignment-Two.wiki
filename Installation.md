@@ -1,7 +1,15 @@
-### Project source can be downloaded from https://github.com/Benitk/OOP-Assignment-Two.git
+#### Project source can be downloaded from https://github.com/Benitk/OOP-Assignment-Two.git
 ---
 #### Launch any IDE and import the project, create new class with a main function.
-`		/*
+---
+#### Each class has additional methods and options(GUI) that you can check in the wiki.
+* Data Structure -> nodeData, edgeData, DGraph
+* Algorithms -> Graph_Algo 
+* Gui -> Graph_GUI
+---
+#### Main example:
+              `
+                /*
 		 * initialize new graph
 		 */
 		DGraph dg = new DGraph(); 
@@ -43,7 +51,6 @@
 		 * initialize new Graph_Algo getting Dgraph - graph as parameter
 		 */
 		Graph_Algo ga = new Graph_Algo(dg);
-
 		/*
 		 * you now able to do algorithms on the graph, for example
 		 */
@@ -53,5 +60,4 @@
 		 * initialize new GUI getting Graph_Algo as paramter
 		 * this line will open the gui windo 
 		 */
-		Graph_GUI gugu = new Graph_GUI(ga);
-`
+		Graph_GUI gugu = new Graph_GUI(ga);`
