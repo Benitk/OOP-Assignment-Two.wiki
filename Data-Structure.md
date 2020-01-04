@@ -1,4 +1,4 @@
-**Dgraph class**- _public DGraph(DGraph g)-_copy constractor
+**DGraph class**- _public DGraph(DGraph g)-_copy constractor
 
 _public node_data getNode(int key)_-return the node_data by key
  
