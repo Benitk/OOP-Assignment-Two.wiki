@@ -3,7 +3,8 @@
 #### To run the GUI you must create a new object of the Graph_GUI class, you can initialize a new object of our Gui by creating new Empty Gui or by passing an object of Graph_Algo.
 #### `Graph_GUI gui = new Graph_GUI(); Graph_GUI gui = new Graph_GUI(graph_algo);`
 ----
-#### You can see our gui Options in the img below, **note that for it to work well you must click on Show Graph first**, that is a known issue.
+#### You can see our gui Options in the img below. 
+## Note that for it to work well you must click on Show Graph first, that is a known issue.
 <a href="https://ibb.co/5GzpDCB"><img src="https://i.ibb.co/bQywhYz/Gui.png" alt="Gui" border="0"></a>
 ----
 #### after clicking on Show Graph another window will open with the graph(could be an empty one), we are using stdDraw to drawing the graph example below.
@@ -15,7 +16,7 @@
 #### connect node 7 to 2 and gave it edge weight of 5 
 <a href="https://ibb.co/6FVHC6B"><img src="https://i.ibb.co/Pg3cHBQ/connect.png" alt="connect" border="0"></a>
 ----
-when using Tsp and shortest Path you can see the result on the graph - that path will change to orange
+#### when using Tsp and shortest Path you can see the result on the graph - that path will change to orange
 <a href="https://ibb.co/nmrHTFD"><img src="https://i.ibb.co/g9y5GxD/using-algorithm.png" alt="using-algorithm" border="0"></a>
 ---
 #### you can save your graph as a img by clicking save on the StdDraw(drawing) windo, and you can save your graph as a file and load it anytime you wish by clicking on the Gui windo.
