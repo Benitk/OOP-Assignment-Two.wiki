@@ -15,7 +15,7 @@
 		DGraph dg = new DGraph(); 
 
 		/*
-		 * creating new points x,y using Point3D for utils 
+		 * creating new points x,y using Point3D from utils 
 		 */
 		Point3D p1 = new Point3D(-4.0, 4.0); 
 		Point3D p2 = new Point3D(3, 8);
