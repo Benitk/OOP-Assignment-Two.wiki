@@ -4,8 +4,7 @@
 #### `Graph_GUI gui = new Graph_GUI(); Graph_GUI gui = new Graph_GUI(graph_algo);`
 ----
 #### You can see our gui Options in the img below. 
-## Note that for it to work well you must click on Show Graph first, that is a known issue
-check [https://github.com/Benitk/OOP-Assignment-Two/issues/1](issue)
+## Note that for it to work well you must click on Show Graph first, that is a known [issue](https://github.com/Benitk/OOP-Assignment-Two/issues/1#issue-545296967)
 <a href="https://ibb.co/5GzpDCB"><img src="https://i.ibb.co/bQywhYz/Gui.png" alt="Gui" border="0"></a>
 ----
 #### after clicking on Show Graph another window will open with the graph(could be an empty one), we are using stdDraw to drawing the graph example below.
