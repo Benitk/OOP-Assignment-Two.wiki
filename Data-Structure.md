@@ -1,6 +1,9 @@
-**Dgraph class**- _public DGraph(DGraph g)-_copy constractor> 
-_public node_data getNode(int key)_-return the node_data by key> 
-_edge_data getEdge(int src, int dest)_-return the edge_data> 
+**Dgraph class**- _public DGraph(DGraph g)-_copy constractor
+
+_public node_data getNode(int key)_-return the node_data by key
+ 
+_edge_data getEdge(int src, int dest)_-return the edge_data 
+
 _public void addNode(node_data n)_ - add a node to the graph
 _public void connect(int src, int dest, double w)_ -connect between two dots
 _public Collection<node_data> getV()_ -return the collection of the node data
