@@ -3,5 +3,14 @@
 #### To run the GUI you must create a new object of the Graph_GUI class, you can initialize a new object of our Gui by creating new Empty Gui or by passing an object of Graph_Algo.
 #### `Graph_GUI gui = new Graph_GUI(); Graph_GUI gui = new Graph_GUI(graph_algo);`
 ----
-#### You can see our gui Options in the img below, note that for it to work well you must click on Show Graph first, that is a known issue.
+#### You can see our gui Options in the img below, **note that for it to work well you must click on Show Graph first**, that is a known issue.
 <a href="https://ibb.co/5GzpDCB"><img src="https://i.ibb.co/bQywhYz/Gui.png" alt="Gui" border="0"></a>
+----
+#### after clicking on Show Graph another window will open with the graph(could be an empty one), we are using stdDraw to drawing the graph example below.
+<a href="https://ibb.co/x39czYF"><img src="https://i.ibb.co/jH0x3zJ/GUI-with-graph.png" alt="GUI-with-graph" border="0"></a>
+----
+#### most of the option will open a popup message that will ask for input with special format please read carefully, for every good or bad input a result will show in the console and the draw will update as well, example below.
+<a href="https://ibb.co/mbkPFbq"><img src="https://i.ibb.co/TY6NqY8/format.png" alt="format" border="0"></a>
+----
+#### connect node 7 to 2 and gave it edge weight of 5 
+<a href="https://ibb.co/6FVHC6B"><img src="https://i.ibb.co/Pg3cHBQ/connect.png" alt="connect" border="0"></a>
