@@ -4,15 +4,15 @@
 ### and using algorithms on it such as: short path calculation, short path passing through a set of vertices, Strongly Connect graph (for directed graph).
 ### In addition, support save the graph to a file and load from it.
        `          /*
-                Data Structure 
+      Data Structure                
                 
+      class DGraph --- >  Hashmap<node.key, nodeData class>
                 
-                class DGraph --- >  Hashmap<node.key, nodeData class>
-                
-                class nodeData ---> Hashmap<node.key(dest), edgeData class>
+      class nodeData ---> Hashmap<node.key(dest), edgeData class>
 
-                every node has hashmap of edges - node as source and other nodes as his destination node
-                1--->2 will return the edge between them
+      every node has hashmap of edges - node as source and other nodes as his destination node
+
+      1--->2 will return the edge between them
                 
       Each cell contains nodeData    Each cell contains edgeData 
                 
