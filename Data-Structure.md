@@ -21,13 +21,29 @@ _public int nodeSize()_-return the size of the nodes
 _public int edgeSize()_- return the size of the edge
 
 
-
-
-
-
-
-
 ***
 
-node data
-edge data
+**class nodeData**
+
+        private HashMap<Integer, edge_data> _edges;- all the edge contain this node
+
+	private int _tag, _key;
+
+	private String _info;
+
+	private double _weight;
+
+	private Point3D _location;
+
+***
+**edgeData**
+
+        private nodeData Src;
+
+	private nodeData Dest;
+
+	private double Weight;
+
+	private String Info;
+
+	private int Tag;
